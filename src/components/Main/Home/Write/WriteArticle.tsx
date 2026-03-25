@@ -192,6 +192,14 @@ const WriteArticle = () => {
         position: "bottom-center",
       });
     else if (imgPreview.length === 1) {
+      toast("사진을 첨부하지 않았을 때, 경고 알림", {
+        style: {
+          borderRadius: "4px",
+          background: "#e74c3c",
+          color: "#fff",
+        },
+        position: "bottom-center",
+      });
       if (!loc.state) {
         const myPromise = Product.postProduct({
           image_urls: [],
